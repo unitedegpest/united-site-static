@@ -1,0 +1,21 @@
+{
+  "name": "المتحدة للخدمات البيئية وتنسيق الحدائق",
+  "short_name": "المتحدة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#faf7ee",
+  "theme_color": "#4c5f24",
+  "description": "مكافحة حشرات ونظافة ولاندسكيب وتوريدات في القاهرة والجيزة",
+  "icons": [
+    {"src": "/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/img/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "احجز زيارة", "url": "/book"},
+    {"name": "بوابة العميل", "url": "/portal"}
+  ]
+}

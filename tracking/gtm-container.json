@@ -1,0 +1,66 @@
+{
+  "exportFormatVersion": 2,
+  "exportTime": "2026-12-30 11:40:00",
+  "containerVersion": {
+    "container": {
+      "publicId": "GTM-XXXXXXX",
+      "name": "المتحدة",
+      "usageContext": ["WEB"],
+      "accountId": "0000000",
+      "containerId": "0000000"
+    },
+    "tag": [
+      {"tagId":"1","name":"GA4 - الإعداد الأساسي","type":"gaawc","parameter":[
+        {"type":"template","key":"tagId","value":"{{GA4 Measurement ID}}"},
+        {"type":"boolean","key":"sendPageView","value":"true"}],"firingTriggerId":["1"]},
+      {"tagId":"2","name":"GA4 - حدث: بدء الحجز","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"booking_start"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["2"]},
+      {"tagId":"3","name":"GA4 - حدث: إرسال الحجز","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"booking_submit"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["3"]},
+      {"tagId":"4","name":"GA4 - حدث: ضغط واتساب","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"whatsapp_click"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["4"]},
+      {"tagId":"5","name":"GA4 - حدث: ضغط اتصال","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"call_click"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["5"]},
+      {"tagId":"6","name":"GA4 - حدث: قراءة مقال","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"article_read"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["6"]},
+      {"tagId":"7","name":"GA4 - حدث: تشغيل فيديو","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"video_play"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["7"]},
+      {"tagId":"8","name":"GA4 - حدث: إرسال نموذج تواصل","type":"gaawe","parameter":[
+        {"type":"template","key":"eventName","value":"lead_form_submit"},
+        {"type":"template","key":"measurementIdOverride","value":"{{GA4 Measurement ID}}"}],"firingTriggerId":["3"]}
+    ],
+    "trigger": [
+      {"triggerId":"1","name":"كل الصفحات","type":"PAGEVIEW"},
+      {"triggerId":"2","name":"حدث مخصص: booking_start","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"booking_start"}]}]},
+      {"triggerId":"3","name":"حدث مخصص: booking_submit","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"booking_submit"}]}]},
+      {"triggerId":"4","name":"حدث مخصص: whatsapp_click","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"whatsapp_click"}]}]},
+      {"triggerId":"5","name":"حدث مخصص: call_click","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"call_click"}]}]},
+      {"triggerId":"6","name":"حدث مخصص: article_read","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"article_read"}]}]},
+      {"triggerId":"7","name":"حدث مخصص: video_play","type":"CUSTOM_EVENT","customEventFilter":[
+        {"type":"equals","parameter":[{"type":"template","key":"arg0","value":"{{_event}}"},{"type":"template","key":"arg1","value":"video_play"}]}]}
+    ],
+    "variable": [
+      {"variableId":"1","name":"GA4 Measurement ID","type":"c","parameter":[{"type":"template","key":"value","value":"G-XXXXXXXXXX"}]},
+      {"variableId":"2","name":"خدمة الطلب","type":"v","parameter":[{"type":"integer","key":"dataLayerVersion","value":"2"},{"type":"boolean","key":"setDefaultValue","value":"false"},{"type":"template","key":"name","value":"service"}]},
+      {"variableId":"3","name":"نوع المكان","type":"v","parameter":[{"type":"integer","key":"dataLayerVersion","value":"2"},{"type":"boolean","key":"setDefaultValue","value":"false"},{"type":"template","key":"name","value":"place_type"}]}
+    ],
+    "builtInVariable": [
+      {"type":"PAGE_URL","name":"Page URL"},{"type":"PAGE_PATH","name":"Page Path"},
+      {"type":"PAGE_HOSTNAME","name":"Page Hostname"},{"type":"REFERRER","name":"Referrer"},
+      {"type":"EVENT","name":"Event"}
+    ],
+    "folder": [],
+    "client": []
+  }
+}

@@ -1,0 +1,4 @@
+Contact: mailto:sales@united-egy.net
+Expires: 2027-12-31T23:59:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://united-egy.net/.well-known/security.txt
